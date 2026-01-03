@@ -1,0 +1,15 @@
+{
+  "Patient_Name": "Janet Jones",
+  "Symptoms": [
+    "Back pain",
+    "Neck pain",
+    "Head pain"
+  ],
+  "Diagnosis": "Whiplash injury",
+  "Treatment": [
+    "Physiotherapy sessions",
+    "Painkillers"
+  ],
+  "Current_Status": "Occasional back pain",
+  "Prognosis": "Given your progress, I\u00e2\u20ac\u2122d expect you to make a full recovery within six months of the accident"
+}

@@ -1,0 +1,17 @@
+{
+  "Subjective": {
+    "Chief_Complaint": "Back pain, Neck pain",
+    "History_of_Present_Illness": "Yes, I went to Moss Bank Accident and Emergency. They checked me over and said it was a whiplash injury, but they didn\u00e2\u20ac\u2122t do any X-rays. They just gave me some advice and sent me home."
+  },
+  "Objective": {
+    "Physical_Exam": "Physical examination completed"
+  },
+  "Assessment": {
+    "Diagnosis": "Whiplash injury",
+    "Severity": "Improving"
+  },
+  "Plan": {
+    "Treatment": "Painkillers for discomfort as needed",
+    "Follow-Up": "Follow up as needed"
+  }
+}
